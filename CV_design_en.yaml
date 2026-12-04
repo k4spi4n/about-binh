@@ -98,4 +98,8 @@ design:
   sections:
     space_between_regular_entries: 0.55em
     space_between_text_based_entries: 0.25em
+  entries:
+    highlights:
+      bullet: ◦
+      nested_bullet: ◦
 
