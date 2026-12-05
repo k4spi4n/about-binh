@@ -29,7 +29,7 @@ cv:
         link: https://b2bpmp.io.vn/
         highlights:
           - Lead developer (full-stack & DevOps) of a production LMS for a training company and its corporate clients, with 10+ training classes and 30+ instructors and staff; turned requirements gathered with the BA into features.
-          - Auto-scheduling that skips holidays, 5-stage TA checklist, attendance, document library, question bank, graded quizzes, 5-role access control; Google Calendar/Gmail/Drive integration; Docker CI/CD.
+          - Auto-scheduling that skips holidays, 5-stage TA checklist, attendance, document library, question bank, graded quizzes, 5-role access control; Google Calendar/Gmail/Drive integration; Docker CI/CD; Wazuh SIEM monitoring.
           - "Technologies: Next.js, PostgreSQL, Docker CI/CD, Google APIs · Link: [b2bpmp.io.vn](https://b2bpmp.io.vn/)"
       - name: DynaTour - Real Estate 3D Tour Solution from Mobile Video
         date: 2026

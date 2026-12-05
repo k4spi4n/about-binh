@@ -29,7 +29,7 @@ cv:
         link: https://b2bpmp.io.vn/
         highlights:
           - Lập trình viên chính (full-stack & DevOps) hệ thống LMS vận hành thực tế cho một doanh nghiệp đào tạo và các khách hàng doanh nghiệp của họ, với hơn 10 lớp đào tạo và hơn 30 giảng viên, nhân sự; cùng BA chuyển yêu cầu thành tính năng.
-          - Lịch học tự động né ngày lễ, checklist trợ giảng 5 giai đoạn, điểm danh, kho tài liệu, ngân hàng câu hỏi, bài kiểm tra chấm điểm, phân quyền 5 vai trò; tích hợp Google Calendar/Gmail/Drive; CI/CD Docker.
+          - Lịch học tự động né ngày lễ, checklist trợ giảng 5 giai đoạn, điểm danh, kho tài liệu, ngân hàng câu hỏi, bài kiểm tra chấm điểm, phân quyền 5 vai trò; tích hợp Google Calendar/Gmail/Drive; CI/CD Docker; giám sát bằng Wazuh SIEM.
           - "Công nghệ: Next.js, PostgreSQL, Docker CI/CD, Google APIs · Link: [b2bpmp.io.vn](https://b2bpmp.io.vn/)"
       - name: DynaTour - Giải pháp tour 3D bất động sản từ video điện thoại
         date: 2026

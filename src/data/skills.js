@@ -69,4 +69,5 @@ export const skills = [
   { name: "Web Exploitation", level: 3, category: "Bảo mật" },
   { name: "LLM & AI Agent Security (MCP/RAG)", level: 4, category: "Bảo mật" },
   { name: "Reverse Engineering / Malware Analysis", level: 4, category: "Bảo mật" },
+  { name: "Blue Team: SIEM (Wazuh), Detection & IR", level: 3, category: "Bảo mật" },
 ];
