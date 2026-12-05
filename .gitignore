@@ -30,3 +30,7 @@ rendercv_output/
 tmpclaude-*
 
 job-recruitment-investigation/
+
+*.stackdump
+.claude/settings.local.json
+.claude/skills/
